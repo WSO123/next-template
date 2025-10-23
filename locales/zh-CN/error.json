@@ -1,0 +1,19 @@
+{
+  "general": {
+    "unknown": "发生未知错误",
+    "network": "网络错误，请检查您的连接。",
+    "timeout": "请求超时，请重试。",
+    "server": "服务器错误，请稍后重试。"
+  },
+  "validation": {
+    "required": "此字段为必填项",
+    "invalid": "输入无效",
+    "tooShort": "输入过短",
+    "tooLong": "输入过长"
+  },
+  "notFound": {
+    "title": "页面未找到",
+    "description": "您查找的页面不存在。",
+    "backHome": "返回首页"
+  }
+}

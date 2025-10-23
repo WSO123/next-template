@@ -1,0 +1,19 @@
+{
+  "general": {
+    "unknown": "Ocorreu um erro desconhecido",
+    "network": "Erro de rede. Verifique sua conexão.",
+    "timeout": "Tempo de solicitação esgotado. Tente novamente.",
+    "server": "Erro do servidor. Tente novamente mais tarde."
+  },
+  "validation": {
+    "required": "Este campo é obrigatório",
+    "invalid": "Entrada inválida",
+    "tooShort": "Entrada muito curta",
+    "tooLong": "Entrada muito longa"
+  },
+  "notFound": {
+    "title": "Página Não Encontrada",
+    "description": "A página que você está procurando não existe.",
+    "backHome": "Voltar ao Início"
+  }
+}

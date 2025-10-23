@@ -1,0 +1,16 @@
+{
+  "email": {
+    "required": "Email is required",
+    "invalid": "Invalid email address"
+  },
+  "password": {
+    "required": "Password is required",
+    "tooShort": "Password must be at least 8 characters",
+    "tooWeak": "Password is too weak"
+  },
+  "username": {
+    "required": "Username is required",
+    "tooShort": "Username must be at least 3 characters",
+    "tooLong": "Username must be at most 20 characters"
+  }
+}

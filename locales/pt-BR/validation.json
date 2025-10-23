@@ -1,0 +1,16 @@
+{
+  "email": {
+    "required": "E-mail é obrigatório",
+    "invalid": "Endereço de e-mail inválido"
+  },
+  "password": {
+    "required": "Senha é obrigatória",
+    "tooShort": "A senha deve ter pelo menos 8 caracteres",
+    "tooWeak": "A senha é muito fraca"
+  },
+  "username": {
+    "required": "Nome de usuário é obrigatório",
+    "tooShort": "O nome de usuário deve ter pelo menos 3 caracteres",
+    "tooLong": "O nome de usuário deve ter no máximo 20 caracteres"
+  }
+}
